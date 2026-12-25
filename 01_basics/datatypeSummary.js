@@ -38,3 +38,14 @@ const myFunction = function(){
 
 console.log(typeof myFunction); // function which is object fucntion
 // all non-primitive types are objects, but not all objects are non-primitive types
+
+
+// ****************************
+
+// Stack (Primitive), Heap (Non-Primitive)
+// primitive gives copy of the original value, non-primitive gives the reference therefore any changes will directly change the original value
+
+// Primitive values (like strings and numbers) are copied by value, so changing them in the copy will not affect the original. 
+// However, nested objects or arrays are copied by reference—both the original and the copy point to the exact same nested object in memory.
+
+// shallow copy and deep copy - will learn!
